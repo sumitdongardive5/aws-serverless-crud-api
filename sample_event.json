@@ -1,0 +1,4 @@
+{
+  "httpMethod": "POST",
+  "body": "{ \"name\": \"Sample Item\", \"description\": \"Created from sample event\" }"
+}
